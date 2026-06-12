@@ -1,4 +1,4 @@
-from flask import Flask, render_template, request
+from Flask import Flask, render_template, request
 import pickle
 
 app = Flask(__name__)
@@ -24,3 +24,5 @@ def predict():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
+    
